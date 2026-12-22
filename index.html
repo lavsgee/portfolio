@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Lavena Gee A. Boluso, IT Professional.">
+  <!-- Edit the page title and description when updating the profile. -->
+  <title>Lavena Gee A. Boluso | IT Professional</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <!-- Reusable decorative icons. Text beside each icon provides its meaning. -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v5c4 3 8 3 12 0v-5m4-3v7"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8 14-1 7 5-3 5 3-1-7m-6-5 1.5 1.5L15 7"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-10 0v2h2v-2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v13"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 18l9 5 9-5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h3l1.5 5-2 1.5a15 15 0 0 0 5 5l1.5-2L21 14v3c0 2-1.5 4-4 4C10 20 4 14 3 7c0-2.5 2-4 4-4Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#home" aria-label="Lavena Boluso, home">
+        <!-- Edit the initials and short name here if needed. -->
+        <span class="brand-mark" aria-hidden="true">LB<span>.</span></span>
+        <span class="brand-text"><strong>Lavena Boluso</strong><small>Portfolio</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-lines" aria-hidden="true"></span><span class="menu-label">Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="profile-name">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <!-- Edit your name, title, introduction and location here. -->
+          <p class="hero-eyebrow"><span class="eyebrow-dot"></span><span id="profile-title">IT Professional</span></p>
+          <h1 id="profile-name">Lavena Gee A.<br>Boluso<span class="name-dot" aria-hidden="true">.</span></h1>
+          <p class="hero-description">Explore my teaching experience, information technology background, and research.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" id="download-cv" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download CV
+            </button>
+            <a class="button button-outline" href="#about">About me <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <p class="cv-note">The CV is generated from the details on this page.</p>
+          <p class="hero-location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span id="profile-location">Pontevedra, Capiz, Philippines</span></p>
+          <span class="sr-only" id="download-status" role="status"></span>
+          <noscript><p class="cv-note">Enable JavaScript to download the CV.</p></noscript>
+        </div>
+
+        <figure class="portrait-card">
+          <div class="portrait-visual">
+            <!-- This portrait was taken from the supplied CV. Replace profile.png to change it. -->
+            <img class="profile-photo" src="profile.png" alt="Portrait of Lavena Gee A. Boluso" width="410" height="615">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div><p class="section-label"><span>01</span> Profile</p><h2 id="about-heading">About me</h2></div>
+        <!-- Edit your biography here. This draft uses only the details you provided. -->
+        <div class="about-copy">
+          <p>I am an IT professional and instructor based in Pontevedra, Capiz, Philippines. My experience includes teaching, student assessment, and supporting client onboarding and service.</p>
+          <p>I earned my Bachelor of Science in Information Technology from Filamer Christian University, graduating Cum Laude in 2024. I am pursuing a Master of Science in Information Technology at Iloilo State University of Fisheries Science and Technology.</p>
+          <p>I also co-authored a study on a web-based e-archive system for student research.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tinted-section" id="education" aria-labelledby="education-heading" data-cv-section="Education">
+      <div class="container">
+        <p class="section-label"><span>02</span> Academic background</p>
+        <h2 id="education-heading">Education</h2>
+        <div class="education-grid">
+          <!-- Edit or duplicate education cards. Keep data-cv-entry on entries to include in the CV. -->
+          <article class="education-card" data-cv-entry>
+            <div class="card-top"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span><span class="status-pill entry-meta">2025–Ongoing</span></div>
+            <h3>Master of Science in Information Technology</h3>
+            <p class="entry-detail">Iloilo State University of Fisheries Science and Technology</p>
+          </article>
+          <article class="education-card" data-cv-entry>
+            <div class="card-top"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span><span class="status-pill entry-meta">2020–2024</span></div>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="entry-detail">Filamer Christian University</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section details-section">
+      <div class="container details-grid">
+        <section id="credentials" aria-labelledby="credentials-heading" data-cv-section="Credentials">
+          <p class="section-label"><span>03</span> Qualifications</p><h2 id="credentials-heading">Credentials</h2>
+          <!-- Edit or duplicate credential entries here. Add dates or issuers when confirmed. -->
+          <div class="credential-list">
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg></span>
+              <div><h3>Civil Service Eligibility</h3><p class="entry-meta">Eligibility · 2025</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg></span>
+              <div><h3>Certificate of Competency (TM I)</h3><p class="entry-meta">Certificate · 2025</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+              <div><h3>Cum Laude</h3><p class="entry-meta">Latin honor · 2024</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg></span>
+              <div><h3>Computer Systems Servicing NC II</h3><p class="entry-meta">National certificate · 2020</p></div>
+            </article>
+            <!-- The publication is already included in the CV through the Projects section. -->
+            <article class="detail-card credential-publication">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+              <div>
+                <p class="entry-meta">Published research</p>
+                <h3>Design and Implementation of a Web Based E-Archive System</h3>
+                <p class="entry-detail">International Journal of Multidisciplinary Research and Analysis</p>
+                <a class="publication-link" href="#projects">View project <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </article>
+          </div>
+          <div class="development" data-cv-section="Professional development">
+            <h3>Professional development</h3>
+            <!-- Selected activities from the CV. Edit titles or dates here. -->
+            <ul class="development-list">
+              <li data-cv-entry><h4>Productivity Tools Using Google Workspace</h4><p class="entry-meta">DICT resource person · 2026</p></li>
+              <li data-cv-entry><h4>Professional Forum</h4><p class="entry-meta">2026</p></li>
+              <li data-cv-entry><h4>Introduction to Python</h4><p class="entry-meta">2025</p></li>
+              <li data-cv-entry><h4>12th Visayas ICT Conference</h4><p class="entry-meta">2024</p></li>
+              <li data-cv-entry><h4>Agile Methodology Seminar</h4><p class="entry-meta">2024</p></li>
+              <li data-cv-entry><h4>IT-BPM Opportunities and Startup Ecosystem</h4><p class="entry-meta">2023</p></li>
+            </ul>
+          </div>
+        </section>
+        <section id="experience" aria-labelledby="experience-heading" data-cv-section="Experience">
+          <p class="section-label"><span>04</span> Professional history</p><h2 id="experience-heading">Experience</h2>
+          <!-- The trainer date is shown as 2025 because the CV's month range is unclear. -->
+          <div class="experience-list">
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div><h3>Instructor</h3><p class="entry-meta">Capiz State University · August 2025–December 22, 2026</p><p class="entry-detail">Delivered instruction, designed practical learning activities, evaluated performance, and guided students.</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div><h3>TESDA Trainer (Instructor)</h3><p class="entry-meta">Digital Business Training Center · 2025</p><p class="entry-detail">Delivered lessons, facilitated learning, and evaluated student performance against course objectives.</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div><h3>Customer Success Manager</h3><p class="entry-meta">Servio Technologies · July 2024–August 2025</p><p class="entry-detail">Supported client onboarding, assistance, and satisfaction.</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div><h3>Part-Time Faculty</h3><p class="entry-meta">Filamer Christian University · 2024–2025</p><p class="entry-detail">Planned and delivered lessons, assessed student progress, and supported learners.</p></div>
+            </article>
+            <article class="detail-card" data-cv-entry>
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div><h3>Part-Time Instructor</h3><p class="entry-meta">Baguio Enhancement of Technology Incorporated · 2024–2025</p><p class="entry-detail">Planned and delivered lessons, facilitated learning, and assessed student progress.</p></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="section tinted-section" id="skills" aria-labelledby="skills-heading" data-cv-section="Skills">
+      <div class="container">
+        <p class="section-label"><span>05</span> Capabilities</p><h2 id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <!-- Edit these skills as needed. Add data-cv-entry to include a completed card in the CV. -->
+          <article class="skill-card" data-cv-entry><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span><h3>Technical</h3><p class="entry-detail">Basic Python, SQL and database concepts, ERP systems, help desk platforms, Microsoft Office, Google Workspace, and basic graphic design.</p></article>
+          <article class="skill-card" data-cv-entry><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg></span><h3>Professional</h3><p class="entry-detail">Communication, organization, time management, analytical problem-solving, documentation, client onboarding, and training.</p></article>
+          <article class="skill-card" data-cv-entry><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span><h3>Teaching and support</h3><p class="entry-detail">Lesson planning, instruction, student assessment, and learner support.</p></article>
+          <article class="skill-card placeholder-card"><span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Subjects handled</h3><p class="entry-detail">Add the subjects you have handled.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading" data-cv-section="Projects and research">
+      <div class="container">
+        <p class="section-label"><span>06</span> Work</p><h2 id="projects-heading">Projects &amp; research</h2>
+        <!-- Edit the publication details here or duplicate this card for another project. -->
+        <article class="project-card" data-cv-entry>
+          <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+          <div>
+            <p class="project-kicker">Published research</p>
+            <h3>Design and Implementation of a Web Based E-Archive System</h3>
+            <p class="entry-detail">A web-based system for organizing, reviewing, publishing, and retrieving student research.</p>
+            <p class="entry-meta">Co-author · September 2026</p>
+            <p class="entry-detail">Study technologies · PHP, MySQL, HTML, CSS, JavaScript</p>
+            <p class="entry-detail">International Journal of Multidisciplinary Research and Analysis</p>
+            <a class="publication-link" href="https://ijmra.in/v9i9/Doc/57.pdf">Read the publication <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div><p class="section-label"><span>07</span> Get in touch</p><h2 id="contact-heading">Contact</h2><p>Connect with me using the details below.</p></div>
+        <div class="contact-links">
+          <!-- Edit the visible contact details and matching mailto/tel links together. -->
+          <a href="mailto:lavenagee.boluso2001@gmail.com"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small><strong id="contact-email">lavenagee.boluso2001@gmail.com</strong></span><svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="tel:+639941997152"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Phone</small><strong id="contact-phone">09941997152</strong></span><svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span id="footer-year">2026</span> Lavena Gee A. Boluso</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
