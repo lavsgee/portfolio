@@ -86,3 +86,15 @@ body{font-family:"DM Sans",sans-serif;background:#f8f7f1;color:var(--ink)}
 .contact-card>a{color:#315d42}
 footer{background:#142a21}
 @media(max-width:650px){.hero-grid{gap:25px}.hero h1{font-size:46px}.service.featured{transform:none}}
+
+/* Profile portrait integration */
+.profile-art{display:flex;align-items:center;justify-content:center;min-height:490px;position:relative}
+.profile-photo-wrap{position:relative;width:min(100%,390px);height:465px;padding:10px;background:#d9c2e8;box-shadow:22px 22px 0 #d5ee9b;overflow:hidden}
+.profile-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 28%;border:0}
+.photo-caption{position:absolute;left:25px;right:25px;bottom:22px;background:#19382deF;color:#fff;padding:13px 16px;display:flex;flex-direction:column;gap:2px}
+.photo-caption span{font-size:7px;letter-spacing:2px;color:#d5ee9b;font-weight:700}
+.photo-caption strong{font:700 14px Manrope,sans-serif}
+.photo-caption small{font-size:9px;color:#d4dfd3}
+.profile-art .float-one{top:70px;left:-15px}
+.profile-art .float-two{bottom:60px;right:-18px}
+@media(max-width:650px){.profile-art{min-height:420px;margin-top:10px}.profile-photo-wrap{width:min(82%,340px);height:400px;box-shadow:13px 13px 0 #d5ee9b}.profile-art .float-one{left:-3px;top:50px}.profile-art .float-two{right:-2px;bottom:35px}}
