@@ -46,3 +46,43 @@ body{font-family:"DM Sans",sans-serif;background:#f8f7f1;color:var(--ink)}
 .contact-card>a{color:#315e3e}
 footer{background:#142c24}
 @media(max-width:650px){.hero-grid{padding-top:48px}.hero h1{font-size:46px}.section{padding:72px 0}.service.featured{transform:none}}
+
+/* Premium editorial refresh */
+:root{--navy:#19382d;--blue:#648b5d;--ink:#1b2a22;--muted:#68766d;--soft:#eef0e8;--line:#dfe4d9;--mint:#d5ee9b}
+body{font-family:"DM Sans",sans-serif;background:#f8f7f1;color:var(--ink)}
+.header{background:#f8f7f1ed;border-color:#e5e7df}
+.brand-mark{background:#19382d;color:#d5ee9b;border-radius:0}
+.nav-contact{background:#19382d;border-radius:0}
+.hero{background:radial-gradient(circle at 85% 18%,#e4ebd9,transparent 30%),#f8f7f1}
+.hero-grid{min-height:590px;gap:70px}
+.eyebrow{background:#e9efe2;color:#536e4c;border-radius:2px}
+.eyebrow i{background:#79a36a;box-shadow:0 0 0 4px #dce9d4}
+.hero h1{font-size:clamp(48px,6vw,76px);letter-spacing:-3px}
+.hero h1 em,h2 em{font-family:Georgia,serif;color:#6d925f;font-weight:400}
+.primary{background:#19382d;border-radius:0;box-shadow:none}
+.outline{border-radius:0}
+.identity-card{background:linear-gradient(145deg,#254b3a,#11281f);border-radius:0;box-shadow:0 25px 65px #19382d30}
+.monogram span{color:#d5ee9b}
+.float{border-radius:0;box-shadow:0 12px 30px #19382d18}
+.band{background:#d5ee9b;color:#19382d}
+.band b{color:#668a55}
+.section h2{letter-spacing:-2px}
+.soft{background:#eef0e8}
+.service{border-radius:0;box-shadow:none}
+.service.featured{background:#19382d;border-color:#19382d;box-shadow:none}
+.service.featured .symbol{background:#315944;color:#d5ee9b}
+.work-card{border-radius:0;box-shadow:none}
+.work-visual{filter:saturate(.8)}
+.upload-slot{background:linear-gradient(135deg,#f4f5ef,#e8ede3);border-bottom:1px dashed #aebda6}
+.upload-slot>span{border-color:#88a77d;color:#638b58}
+.upload-slot b{color:#355c43}
+.work-copy span{background:#eef2e9;color:#60785b}
+.resume-box{background:linear-gradient(110deg,#19382d,#2d5741);border-radius:0}
+.white{border-radius:0}
+.contact{background:#e7eddf}
+.contact-card{background:#d5e2ca;border-radius:0}
+.contact-card h3{color:#496747}
+.contact-card h3 b{color:#19382d}
+.contact-card>a{color:#315d42}
+footer{background:#142a21}
+@media(max-width:650px){.hero-grid{gap:25px}.hero h1{font-size:46px}.service.featured{transform:none}}
